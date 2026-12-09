@@ -1,5 +1,19 @@
 # Shared media
 
+## At a glance
+
+Visual summary of the documented behavior; see the requirements and acceptance details below.
+
+```mermaid
+graph TD
+ A[Explicitly linked visits] --> B[Eligible photos]
+ B --> C[Prepare and verify copies]
+ C --> D{All verified?}
+ D -->|No| E[Remain Personal]
+ D -->|Yes| F[Publication may proceed]
+ G[Owner Google Drive originals] -.-> B
+```
+
 ## Approved behavior
 
 - **MEDIA-001** — Share only eligible photos from explicitly linked visits. Personal originals remain in the owner's Google Drive. Approval: Social Sharing PRD, media constraints.

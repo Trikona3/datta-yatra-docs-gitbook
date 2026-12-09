@@ -1,5 +1,20 @@
 # Community feed
 
+## At a glance
+
+Visual summary of the documented behavior; see the requirements and acceptance details below.
+
+```mermaid
+graph TD
+ A[Eligible followed journeys] --> B[Relevant public journeys]
+ B --> C[Wider public journeys]
+ C --> D[Authorized deduplicated page]
+ D --> E[Open card]
+ E --> F{Access still allowed?}
+ F -->|Yes| G[Read-only detail]
+ F -->|No| H[Deny]
+```
+
 ## Approved behavior
 
 - **FEED-001** — Eligible followed accounts take precedence, followed by geographically relevant public journeys and wider public fallback. Geographic ranking uses self-declared location. Approval: Social Sharing PRD, feed.

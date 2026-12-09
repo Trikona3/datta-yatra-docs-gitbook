@@ -1,5 +1,18 @@
 # Community and Sharing
 
+## At a glance
+
+Visual summary of the documented behavior; see the requirements and acceptance details below.
+
+```mermaid
+graph TD
+ A[Community and sharing] --> B[Profiles and connections]
+ A --> C[Sharing and visibility]
+ C --> D[Shared media]
+ C --> E[Community feed]
+ E --> F[View counts]
+```
+
 Share a pilgrimage, find authorized journeys from other pilgrims and see aggregate views. Personal pilgrimage management continues alongside community sharing.
 
 - [Sharing and visibility](sharing.md)

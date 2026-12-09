@@ -1,5 +1,18 @@
 # Profiles and connections
 
+## At a glance
+
+Visual summary of the documented behavior; see the requirements and acceptance details below.
+
+```mermaid
+graph TD
+ A[Follow account] --> B{Public account?}
+ B -->|Yes| C[Following]
+ B -->|No| D[Pending request]
+ D -->|Accepted| C
+ D -->|Rejected| E[No follower access]
+```
+
 ## Approved behavior
 
 - **PROFILE-001** — Account visibility defaults to Private. Public accounts can be followed immediately. Approval is required to follow Private accounts. Approval: Social Sharing PRD, visibility and connections.

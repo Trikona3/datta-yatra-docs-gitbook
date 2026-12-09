@@ -1,5 +1,19 @@
 # View counts
 
+## At a glance
+
+Visual summary of the documented behavior; see the requirements and acceptance details below.
+
+```mermaid
+graph TD
+ A[Detail open] --> B{Authorized non-owner intentional open?}
+ B -->|No| X[No increment]
+ B -->|Yes| C{Retry of same open?}
+ C -->|Yes| X
+ C -->|No| D[Increment aggregate]
+ D --> E[Show aggregate only to authorized viewers]
+```
+
 ## Approved behavior
 
 - **VIEW-001** — Count intentional authorized non-owner detail opens, including repeat opens. Retries, feed impressions, rebuilds, media requests and owner opens do not add views. Approval: Social Sharing PRD and Phase 5 acceptance scope.
