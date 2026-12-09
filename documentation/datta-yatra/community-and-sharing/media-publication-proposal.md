@@ -2,6 +2,23 @@
 
 Status: Proposed
 
+## At a glance
+
+Proposed workflow only; not a claim of deployed behavior.
+
+```mermaid
+graph TD
+ A[Share intent] --> B[Durable commit]
+ B --> C[Prompt dispatch]
+ C --> D[Verify copy]
+ D --> E[Recheck publication]
+ E --> F{All ready and still eligible?}
+ F -->|Yes| G[Confirm Shared]
+ F -->|No| H[Remain Personal]
+ I[Scheduled recovery] --> C
+ I --> E
+```
+
 ## Proposed behavior and design
 
 On Share, record publication intent and required copy work durably. Dispatch promptly after the commit. Once a copy is verified, promptly check affected publication intents. Retain scheduled recovery for interruptions and missed events. Treat duplicate deliveries as retries of existing work.

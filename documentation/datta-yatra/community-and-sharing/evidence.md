@@ -1,5 +1,16 @@
 # Implementation evidence
 
+## At a glance
+
+Evidence review process; runtime verification remains pending.
+
+```mermaid
+graph LR
+ A[Approved requirement] --> B[Source observation]
+ B --> C[Runtime verification pending]
+ C --> D[Record verified outcome]
+```
+
 Beta source reviewed at revision `8ae756995be4c48c90c6b67f4b1da9920b2a84ef`. Findings refer to the inspected source and test cases. Runtime and release behavior require separate verification.
 
 | Requirement | Source-level observation | Verification remaining |

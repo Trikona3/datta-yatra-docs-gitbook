@@ -1,5 +1,24 @@
 # Sharing and visibility
 
+## At a glance
+
+Visual summary of the documented behavior; see the requirements and acceptance details below.
+
+```mermaid
+graph TD
+ A[Viewer requests pilgrimage] --> B{Owner?}
+ B -->|Yes| C[Owner access]
+ B -->|No| D{Shared?}
+ D -->|No| X[Deny]
+ D -->|Yes| E{Account public?}
+ E -->|Yes| F{Signed in?}
+ E -->|No| G{Approved follower?}
+ F -->|Yes| H[Read-only access]
+ F -->|No| X
+ G -->|Yes| H
+ G -->|No| X
+```
+
 ## Approved behavior
 
 - **SHARE-001** — Pilgrimages start Personal and only the owner can initiate sharing. Approval: Social Sharing PRD, sharing lifecycle.
